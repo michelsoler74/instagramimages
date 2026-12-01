@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import { Inter } from "next/font/google";
-import "./globals.css"; // Asegurado que el layout principal importa el archivo global correcto
+import "./globals.css";
 
 const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
-  title: "Instagram Image Optimizer",
-  description: "Optimiza tus imágenes para Instagram",
+  title: "Instagram Image Optimizer | M-IA Studios",
+  description:
+    "Optimiza, recorta y adapta tus imágenes para Instagram, Stories, Reels y YouTube gratis y 100% en tu navegador. Creado por M-IA Studios.",
 };
 
 export default function RootLayout({
@@ -16,7 +17,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="es">
-      <body className={inter.className}>{children}</body>
+      <body className={`${inter.className} antialiased`}>{children}</body>
     </html>
   );
 }
